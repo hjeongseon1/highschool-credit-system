@@ -1,0 +1,461 @@
+.page-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+}
+
+.grade-tabs {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.grade-tab {
+    background: #f8f9fa;
+    border: none;
+    padding: 1rem 2rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-radius: 0;
+}
+
+.grade-tab:hover {
+    background: #e9ecef;
+}
+
+.grade-tab.active {
+    background: #007bff;
+    color: white;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.group-item {
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 2px solid transparent;
+}
+
+.group-item:hover {
+    background: #f8f9fa;
+    transform: translateX(5px);
+}
+
+.group-item.active {
+    background: #e3f2fd;
+    border-color: #2196f3;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #6c757d;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+.subject-checkbox {
+    margin-right: 0.5rem;
+}
+
+.form-check-label {
+    cursor: pointer;
+    width: 100%;
+}
+
+.loading-spinner {
+    text-align: center;
+    padding: 2rem;
+}
+
+.card-header {
+    font-weight: 600;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.save-message {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1050;
+    display: none;
+}
+
+/* 교과별 탭 스타일 */
+.subject-area-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.area-tab {
+    padding: 8px 16px;
+    border: 1px solid #dee2e6;
+    background: white;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 0.9rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.area-tab:hover {
+    background: #e9ecef;
+    transform: translateY(-1px);
+}
+
+.area-tab.active {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+/* 과목 유형별 섹션 */
+.subject-type-section {
+    margin-bottom: 15px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.type-header {
+    padding: 8px 15px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.type-general { background: #007bff; }
+.type-career { background: #28a745; }
+.type-convergence { background: #17a2b8; }
+
+.subject-list {
+    padding: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.subject-checkbox-item {
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+    position: relative;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.subject-checkbox-item:hover {
+    background-color: #f8f9fa;
+}
+
+.subject-checkbox-item .form-check {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+}
+
+.subject-checkbox-item .form-check-input {
+    margin-top: 0;
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+.subject-checkbox-item .form-check-label {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding-left: 0;
+}
+
+.credit-editor {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 8px;
+    font-size: 0.75rem;
+}
+
+.credit-input {
+    width: 45px;
+    padding: 2px 6px;
+    border: 1px solid #ced4da;
+    border-radius: 3px;
+    text-align: center;
+    font-size: 0.75rem;
+    background: white;
+}
+
+.credit-input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 1px rgba(13, 110, 253, 0.25);
+    outline: none;
+}
+
+.credit-input.modified {
+    background-color: #fff3cd;
+    border-color: #ffc107;
+}
+
+.credit-status {
+    color: #6c757d;
+    font-size: 0.7rem;
+}
+
+.area-content {
+    display: none;
+}
+
+.area-content.active {
+    display: block;
+}
+
+.quick-access-bar {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* 중복 과목 표시 스타일 */
+.subject-duplicate {
+    background-color: #fff3cd !important;
+    border-left: 3px solid #ffc107;
+}
+
+.duplicate-warning {
+    color: #856404;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+/* 체크박스 체크 표시 강제 적용 */
+.form-check-input.subject-checkbox:checked {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e") !important;
+}
+
+/* 체크된 항목의 배경색 변경 */
+.subject-checkbox-item:has(.subject-checkbox:checked) {
+    background-color: #e3f2fd !important;
+    border-left: 4px solid #2196f3 !important;
+    border-radius: 4px !important;
+}
+
+/* 체크된 항목의 글자 굵게 */
+.subject-checkbox:checked + .form-check-label .subject-name {
+    font-weight: bold !important;
+    color: #1976d2 !important;
+}
+
+/* 과목 없음 메시지 스타일 */
+.no-subjects-message {
+    text-align: center;
+    padding: 2rem;
+    color: #6c757d;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin: 1rem;
+}
+
+.no-subjects-message i {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+/* 필수/선택 그룹 스타일 */
+.required-group {
+    border-left: 4px solid #dc3545 !important;
+}
+
+.required-group:hover {
+    background: #f8d7da !important;
+}
+
+.required-group.active {
+    background: #f5c6cb !important;
+    border-color: #dc3545 !important;
+}
+
+.optional-group {
+    border-left: 4px solid #0d6efd !important;
+}
+
+.optional-group:hover {
+    background: #d1ecf1 !important;
+}
+
+.optional-group.active {
+    background: #bee5eb !important;
+    border-color: #0d6efd !important;
+}
+
+/* 간단한 그룹 아이템 스타일 */
+.group-item-simple {
+    padding: 0.75rem;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid #dee2e6;
+    background: white;
+}
+
+.group-item-simple:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.group-title {
+    font-size: 0.9rem;
+    line-height: 1.3;
+    margin-bottom: 0.25rem;
+}
+
+.group-info {
+    font-weight: normal;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+.group-subjects {
+    font-size: 0.8rem;
+    line-height: 1.2;
+    margin-top: 0.25rem;
+    padding-left: 0.5rem;
+}
+
+/* ✅ 이미 선택된 과목 스타일 */
+.subject-already-selected {
+    background-color: #e8f5e8 !important;
+    border-left: 4px solid #4caf50 !important;
+    opacity: 0.8;
+    position: relative;
+}
+
+.subject-already-selected:hover {
+    background-color: #e8f5e8 !important;
+    transform: none !important;
+    cursor: not-allowed;
+}
+
+.subject-already-selected .form-check-input {
+    background-color: #4caf50 !important;
+    border-color: #4caf50 !important;
+    cursor: not-allowed;
+}
+
+.subject-already-selected .form-check-input:disabled {
+    opacity: 1;
+}
+
+.subject-already-selected .form-check-label {
+    cursor: not-allowed;
+    color: #2e7d2e !important;
+}
+
+.subject-already-selected .subject-name {
+    font-weight: 500;
+    text-decoration: line-through;
+    text-decoration-color: #4caf50;
+}
+
+.already-selected-badge {
+    background-color: #4caf50;
+    color: white;
+    font-size: 0.65rem;
+    padding: 2px 6px;
+    border-radius: 10px;
+    margin-left: 8px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.subject-already-selected .credit-display {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 8px;
+    font-size: 0.75rem;
+}
+
+.subject-already-selected .credit-value {
+    background-color: #4caf50;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+/* 이미 선택된 과목 정보 텍스트 */
+.subject-already-selected .text-muted {
+    font-size: 0.7rem;
+    line-height: 1.2;
+    margin-top: 3px;
+}
+
+.subject-already-selected .text-muted i {
+    margin-right: 3px;
+}
+
+/* ❌ 제거: has 선택자 사용 불가 */
+/* .subject-checkbox-item:has(.subject-checkbox:checked) { ... } */
+
+/* ✅ 대신 JavaScript로 클래스 추가/제거하는 방식 사용 */
+.subject-checkbox-item.checked {
+    background-color: #e3f2fd !important;
+    border-left: 4px solid #2196f3 !important;
+    border-radius: 4px !important;
+}
+
+.subject-checkbox-item.checked .subject-name {
+    font-weight: bold !important;
+    color: #1976d2 !important;
+}
+
+/* 반응형 대응 */
+@media (max-width: 768px) {
+    .already-selected-badge {
+        font-size: 0.6rem;
+        padding: 1px 4px;
+    }
+    
+    .subject-already-selected .credit-value {
+        font-size: 0.65rem;
+        padding: 1px 4px;
+    }
+    
+    .subject-already-selected .text-muted {
+        font-size: 0.65rem;
+    }
+}
