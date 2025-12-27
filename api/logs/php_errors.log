@@ -1,0 +1,5 @@
+[29-Jul-2025 16:23:18 Asia/Seoul] 데이터베이스 연결 오류: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[29-Jul-2025 16:23:32 Asia/Seoul] 데이터베이스 연결 오류: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[29-Jul-2025 16:32:04 Asia/Seoul] 데이터베이스 연결 오류: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[29-Jul-2025 16:33:08 Asia/Seoul] 데이터베이스 연결 오류: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[29-Jul-2025 16:35:36 Asia/Seoul] 데이터베이스 연결 오류: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
